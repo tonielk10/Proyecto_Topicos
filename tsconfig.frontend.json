@@ -1,0 +1,14 @@
+{
+  // shortcut: el prompt pidió "configuración exacta indicada" sin pegarla; se usó configuración ES2022+DOM estándar mínima compatible con TS 7.1.2 (revisar si el frontend requiere otro moduleResolution o flags).
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "rootDir": "frontend/src",
+    "outDir": "dist/frontend",
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["frontend/src/**/*.ts"]
+}

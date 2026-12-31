@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "dev": "tsx watch backend/src/index.ts",
+    "build:backend": "tsc -p tsconfig.backend.json",
+    "build:frontend": "tsc -p tsconfig.frontend.json",
+    "build": "npm run build:backend && npm run build:frontend",
+    "start": "node dist/backend/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mongodb": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2"
+  }
+}
