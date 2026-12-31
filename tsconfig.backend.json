@@ -1,0 +1,16 @@
+{
+  // shortcut: el prompt pidió "configuración exacta indicada" sin pegarla; se usó configuración CommonJS estándar mínima compatible con TS 7.1.2 (revisar si se requieren flags adicionales).
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "CommonJS",
+    "types": ["node"],
+    "rootDir": "backend/src",
+    "outDir": "dist/backend",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true
+  },
+  "include": ["backend/src/**/*.ts"]
+}
